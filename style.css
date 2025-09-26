@@ -1,0 +1,33 @@
+/* Center the cards on the page */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;   /* stack the cards vertically */
+  justify-content: center;  /* center them vertically */
+  align-items: center;      /* center them horizontally */
+  background-color: #f2f2f2; /* light gray background */
+}
+
+/* Style for each student card */
+.card {
+  background-color: #d0f0ff; /* light blue background */
+  border: 2px solid #3399cc; /* blue border */
+  border-radius: 8px;        /* rounded corners */
+  padding: 20px;             /* space inside the card */
+  margin: 10px;              /* space between cards */
+  text-align: center;        /* center the text */
+  transition: transform 0.3s; /* smooth effect when hovering */
+}
+
+/* Make the student name bold and bigger */
+.card h2 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Hover effect: make the card slightly bigger */
+.card:hover {
+  transform: scale(1.05); /* slightly enlarge the card */
+}
